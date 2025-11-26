@@ -1,0 +1,337 @@
+PROMPT START
+
+You are an expert senior front-end engineer.
+Build a production-ready React SPA Admin Panel with the following specifications:
+
+🎨 1. Overall Architecture
+
+Use React + Vite or Next.js App Router (recommended).
+
+Use TypeScript.
+
+Use TailwindCSS with a clean, modern, minimal UI.
+
+Use shadcn/ui components for cards, tables, forms, dropdowns, dialogs, sidebar, navbar.
+
+Use React Query for API data fetching.
+
+Use Zustand or Jotai for global state.
+
+Use React Hook Form + Zod for all forms.
+
+Use Framer Motion for small animations.
+
+Use React Router (if SPA).
+
+🌍 2. Internationalization (i18n)
+
+Support Arabic + English fully.
+
+Auto-detect language.
+
+Switch languages dynamically.
+
+Full RTL/LTR handling.
+
+Use i18next with namespaces.
+
+All components & layouts auto-adapt direction.
+
+Use Cairo font globally.
+
+🎨 3. Theming
+
+Full multiple themes (light, dark, custom palette).
+
+User can switch theme dynamically.
+
+Save theme in localStorage.
+
+Support system-theme detection.
+
+Colors must follow dashboard palette standards:
+
+Primary
+
+Secondary
+
+Success
+
+Info
+
+Warning
+
+Danger
+
+Background
+
+All components must use CSS variables to adapt.
+
+🔐 4. Auth System
+
+Build complete auth pages with full functionality:
+
+Login
+
+Register
+
+Forgot Password
+
+OTP / 2FA page
+
+Reset Password
+
+Email verification
+
+Role-based routes
+
+Protected routes & guards
+
+"Remember me" feature
+
+Expired session handler
+
+Auth layout separate from main layout
+
+🧱 5. Dashboard Layout
+
+Create a modern dashboard structure:
+
+Sidebar (collapsible)
+
+Navbar with:
+
+Search bar
+
+User menu
+
+Theme switcher
+
+Language switcher
+
+Notifications
+
+Breadcrumbs
+
+Tabs for subpages
+
+Dynamic page titles
+
+Responsive design (mobile first)
+
+🔍 6. Global Components
+
+Build reusable components:
+
+DataTable with:
+
+Pagination
+
+Global search
+
+Column filtering
+
+Sortable columns
+
+Export (CSV, PDF)
+
+Row selection + bulk actions
+
+Cards with:
+
+Stats
+
+KPI
+
+Graphs (use Recharts)
+
+Dialogs:
+
+Confirmation dialog
+
+Delete dialog
+
+Form dialog
+
+Global Toast system
+
+Global Modal
+
+Empty states
+
+Skeleton loaders
+
+File uploader with preview
+
+Avatar component
+
+Country selector
+
+Date Range Picker
+
+Rich Text Editor
+
+🧭 7. Pages to Generate
+
+Generate all essential admin panel pages:
+
+Dashboard Home
+
+Stats cards
+
+Recent activity
+
+Charts
+
+KPI trends
+
+Quick links section
+
+Users Management
+
+Users list (table)
+
+Add user (form)
+
+Edit user
+
+View user details
+
+Roles & permissions
+
+Bulk actions
+
+Projects / Resources
+
+Projects list
+
+Add project
+
+Edit project
+
+Project overview page
+
+Project settings
+
+Activity log
+
+Settings Module (Full)
+General Settings:
+
+App name
+
+Logo upload
+
+Primary color picker
+
+Language settings
+
+Theme settings
+
+Currency
+
+Account Settings:
+
+Profile page
+
+Change password
+
+Two-factor authentication
+
+Connected devices
+
+Billing:
+
+Plans & pricing
+
+Subscription page
+
+Payment methods
+
+Invoices table
+
+Integrations:
+
+Webhooks
+
+API Keys
+
+Third-party services
+
+System Pages
+
+404
+
+500
+
+Maintenance mode
+
+Access denied
+
+🧪 8. API Integration Layer
+
+Auto-create API service structure:
+
+auth.api.ts
+
+users.api.ts
+
+settings.api.ts
+
+dashboard.api.ts
+
+All APIs use:
+
+Axios instance
+
+Token interceptor
+
+Error handler
+
+Retry logic
+
+Toast notifications
+
+📱 9. UX Rules
+
+Must be extremely clean and modern.
+
+All pages must be responsive.
+
+Consistent spacing using Tailwind configs.
+
+Use motion effects for cards and table rows.
+
+Form validation must be clear with instant feedback.
+
+🧩 10. Output Requirements
+
+Your output should include:
+
+Folder structure
+
+Main files
+
+All components code
+
+Routing setup
+
+Full pages code
+
+i18n setup
+
+Theme system
+
+Auth flow
+
+API integration
+
+Example JSON/mock data
+
+All dialogs and forms
+
+All reusable UI blocks
+
+Build everything with clean, scalable architecture.
+
+PROMPT END
